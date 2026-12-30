@@ -36,7 +36,7 @@ pipeline{
         stage('Final result'){
             when{
                 expression{
-                    currentBuild.buildResult == 'SUCCESS'
+                    currentBuild.currentResult == 'SUCCESS'
                 }
             }
             steps{
